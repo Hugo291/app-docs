@@ -21,7 +21,7 @@
 <body>
 
 <h1>Tour de <span>Garde</span> — Politique de confidentialité</h1>
-<p class="meta">Dernière mise à jour : 5 décembre 2026 · Version 2.3 (sondage des packs) · <code>com.hfc.wave</code> · <a href="privacy.en.html">English</a></p>
+<p class="meta">Dernière mise à jour : 5 décembre 2026 · Version 2.4 (compte des premiers niveaux) · <code>com.hfc.wave</code> · <a href="privacy.en.html">English</a></p>
 
 <p>Cette politique s'applique à l'application <strong>Tour de Garde</strong> (<code>com.hfc.wave</code>), publiée
 sur Google Play (Android) et sur l'App Store (iPhone et iPad) par <strong>PIXELMORE</strong> (Hugo Ferreira). Elle décrit exactement ce que l'application fait de vos
@@ -41,19 +41,20 @@ nous sont jamais envoyées.</li>
 <li><strong>Note</strong> : la fenêtre de notation officielle d'Apple ; l'application ne voit ni la note, ni l'avis.</li>
 <li><strong>Mise à jour</strong> : l'application demande à l'App Store le numéro de sa dernière version, sans rien envoyer
 qui vous identifie.</li>
-<li><strong>Sondages</strong> : identiques (réponses anonymes, vers Google Firebase), seules données collectées
-sur iOS, jamais liées à votre identité.</li>
+<li><strong>Sondages et compte des premiers niveaux</strong> : identiques (anonymes, vers Google Firebase), seules
+données collectées sur iOS, jamais liées à votre identité.</li>
 </ul>
 
 <h2>Ce que l'application ne fait pas</h2>
 <p>Aucun compte propre au jeu n'est demandé : ni inscription, ni adresse e-mail, ni numéro de téléphone. Il n'existe aucun
-serveur du jeu : rien de ce que vous faites dans Tour de Garde n'est envoyé à PIXELMORE, à une seule exception facultative, les sondages décrits plus bas (réponses anonymes). L'application n'accède ni à vos
+serveur du jeu : rien de ce que vous faites dans Tour de Garde n'est envoyé à PIXELMORE, à deux exceptions facultatives et anonymes, décrites plus bas : les sondages et le compte des premiers niveaux. L'application n'accède ni à vos
 contacts, ni à votre position, ni à vos photos, ni au microphone, ni à l'appareil photo, et ne contient aucun outil de
-mesure d'audience (ni Google Analytics), aucun rapport de plantage et aucune bibliothèque de suivi ; Firebase ne sert qu'à recevoir les réponses des sondages. Aucune
+mesure d'audience (ni Google Analytics), aucun rapport de plantage et aucune bibliothèque de suivi ; Firebase ne sert qu'à recevoir les réponses des sondages et ce compte. Aucune
 donnée n'est vendue, louée ni transmise à des courtiers en données.</p>
-<p>Cinq services de Google interviennent en revanche, et chacun seulement à votre initiative : les <strong>achats</strong>
+<p>Cinq services de Google interviennent en revanche, chacun seulement à votre initiative, sauf le compte des premiers
+niveaux, allumé au départ et qui s'éteint dans les Réglages : les <strong>achats</strong>
 (Google Play), la <strong>vidéo récompensée</strong> « Écus gratuits » (Google AdMob), <strong>Google Play Jeux</strong>,
-les <strong>sondages</strong> après un achat ou un pack (Google Firebase) et, si vous les ouvrez, la fiche Google Play du jeu
+les <strong>sondages</strong> après un achat ou un pack et le <strong>compte des premiers niveaux</strong> (Google Firebase) et, si vous les ouvrez, la fiche Google Play du jeu
 (partage, note). Ils sont décrits ci-dessous.</p>
 
 <h2>Votre progression reste sur votre appareil</h2>
@@ -69,7 +70,7 @@ application, dans la sauvegarde de votre compte Google, à laquelle nous n'avons
 
 <h2>Hors ligne</h2>
 <p>Le jeu fonctionne entièrement hors ligne : la partie, la progression et la sauvegarde locale ne demandent pas Internet.
-Seuls les achats, la vidéo récompensée, Google Play Jeux, les sondages, le partage d'une victoire et l'ouverture de la
+Seuls les achats, la vidéo récompensée, Google Play Jeux, les sondages, le compte des premiers niveaux, le partage d'une victoire et l'ouverture de la
 fiche Google Play passent par le réseau.</p>
 
 <h2>Achats facultatifs, par Google Play</h2>
@@ -183,6 +184,25 @@ aucune récompense en échange et ne renvoie vers aucune page de notation.</p>
   vendues, ni partagées avec d'autres tiers.</li>
 </ul>
 
+<h2>Compte anonyme des premiers niveaux</h2>
+<p>Depuis la version 1.9, pour savoir où les nouveaux joueurs s'arrêtent avant le premier boss, le jeu envoie, une seule
+fois chacun, les niveaux 1-1 à 1-6 que vous essayez et ceux que vous gagnez : douze envois au plus, pour toute la vie de
+votre partie. Seules les parties commencées avec la version 1.9 ou une version suivante sont comptées. Ce compte est
+allumé au départ ; vous l'éteignez à tout moment dans Réglages → « Aider à améliorer le jeu ». Éteint, plus rien n'est
+envoyé.</p>
+<ul>
+  <li><strong>Ce qui est envoyé</strong> : le niveau (1-1 à 1-6), « essayé » ou « gagné », le numéro de version du jeu,
+  la semaine où votre partie a commencé (par exemple 2027-W01) et l'heure d'envoi donnée par le serveur. Rien d'autre.</li>
+  <li><strong>Anonyme</strong> : aucun compte, aucun nom, aucun identifiant d'appareil ou de publicité n'est joint. Chaque
+  envoi porte son propre numéro tiré au hasard : même deux envois venus du même téléphone ne peuvent pas être reliés
+  entre eux.</li>
+  <li><strong>Où</strong> : dans la même base Google Firebase (Cloud Firestore) que les sondages, hébergée en Europe,
+  dans les mêmes conditions (voir plus haut), sans possibilité de relire les envois depuis l'application.</li>
+  <li><strong>À quoi ça sert</strong> : PIXELMORE compte, semaine par semaine, combien de nouveaux joueurs essaient et
+  gagnent chacun de ces niveaux, pour rendre le début du jeu plus clair. Ces chiffres ne sont ni vendus, ni partagés avec
+  d'autres tiers.</li>
+</ul>
+
 <h2>Statistiques de Google Play</h2>
 <p>Pour les utilisateurs qui ont activé le partage des données d'utilisation et de diagnostic sur leur téléphone, Google
 peut fournir à PIXELMORE, dans la Play Console, des statistiques agrégées (installations, plantages). Ces statistiques
@@ -222,8 +242,8 @@ Jeux → Tour de Garde), ou depuis <a href="https://myaccount.google.com/">votre
 traitées par Google AdMob, utilisez les réglages de l'identifiant publicitaire décrits plus haut et
 <a href="https://myaccount.google.com/">votre compte Google</a>.</p>
 
-<p>Les réponses aux sondages ne portent aucun identifiant : PIXELMORE ne peut pas retrouver quelle réponse est la vôtre,
-et ne peut donc pas la supprimer individuellement. Si vous avez écrit un mot par erreur, écrivez-nous à l'adresse
+<p>Les réponses aux sondages et les envois du compte des premiers niveaux ne portent aucun identifiant : PIXELMORE ne
+peut pas retrouver lesquels sont les vôtres, et ne peut donc pas les supprimer individuellement. Si vous avez écrit un mot par erreur, écrivez-nous à l'adresse
 indiquée plus bas en citant son texte, et nous le supprimerons.</p>
 
 <h2>Vos droits</h2>
@@ -231,7 +251,7 @@ indiquée plus bas en citant son texte, et nous le supprimerons.</p>
 vous identifier ; les données de Google Play Jeux et de Google AdMob sont détenues par Google, qui en est responsable et
 auprès de qui vous pouvez exercer vos droits (accès, effacement, opposition, retrait du consentement). Conformément au
 RGPD, vous disposez aussi envers nous d'un droit d'accès, de rectification, d'effacement et d'opposition ; hormis les réponses anonymes aux sondages
-(voir plus haut), il n'y a rien à rectifier ni à effacer de notre côté, mais vous pouvez nous écrire à l'adresse indiquée plus bas. Vous pouvez introduire
+et le compte anonyme des premiers niveaux (voir plus haut), il n'y a rien à rectifier ni à effacer de notre côté, mais vous pouvez nous écrire à l'adresse indiquée plus bas. Vous pouvez introduire
 une réclamation auprès de la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a> ou de l'autorité de protection des
 données de votre pays.</p>
 
