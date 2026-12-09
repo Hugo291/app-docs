@@ -20,7 +20,7 @@
 <body>
 
 <h1>Code Duo — Privacy Policy</h1>
-<p class="meta">Last updated: December 7, 2026 · Version 1.1</p>
+<p class="meta">Last updated: December 9, 2026 · Version 1.2</p>
 
 <h2>No data collection by the publisher</h2>
 <p>
@@ -37,9 +37,31 @@
   The app does not transmit any personal data to our servers. It sends data to a third
   party only if you choose to sign in to Google Play Games (see below).
   No app-specific account, no cloud, no synchronization of your information. A game's secret
-  combination is passed from one phone to another only through a
+  combination is passed from one phone to another through a
   <strong>locally scanned QR code</strong>, directly between the two devices, without
-  going through any server or network. The app works 100% offline.
+  going through any server or network, or, if you choose to send it, through a
+  <strong>share link</strong> (see below). The game works 100% offline.
+</p>
+
+<h2>Share links (optional)</h2>
+<p>
+  A duel can also be sent as a <strong>link</strong>
+  (<code>https://pixelmore.app/code-duo/j/…</code>) that <strong>you</strong> choose to send, with the
+  messaging app of your choice (Android's share sheet). The secret combination is written in the link in
+  an encoded form (not readable by eye); it then travels through the messaging service you chose, which
+  has its own rules. After a win, you can also share an image of your grid (black and white pegs, never the
+  colors of the code) with this link. The app shares nothing by itself: nothing is sent until you press a
+  share button.
+</p>
+<p>
+  When someone opens a link while Code Duo is installed, the game opens directly and reads the combination
+  <strong>on the device</strong>, sending nothing. If Code Duo is not installed, the link opens a static page on
+  pixelmore.app that redirects to the Google Play listing; the site's host (OVH) then keeps the usual technical
+  web-server logs (IP address, date). On the <strong>first launch</strong> after an install from such a link,
+  the app reads, <strong>on the device</strong> and only once, the <strong>install referrer</strong> that Google Play
+  provides (Play Install Referrer) to recover the challenge. It does not send it anywhere and does not keep it.
+  It contains no personal information: the game's name, where the link came from (QR, daily, win, invitation)
+  and the challenge token.
 </p>
 
 <h2>Google Play Games (optional)</h2>
