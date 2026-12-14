@@ -20,7 +20,7 @@
 <body>
 
 <h1>Charge Mentale — Politique de confidentialité</h1>
-<p class="meta">Dernière mise à jour : 2 juin 2026 · Version 1.0</p>
+<p class="meta">Dernière mise à jour : 14 décembre 2026 · Version 1.1</p>
 
 <h2>Aucune collecte de données</h2>
 <p>
@@ -33,8 +33,7 @@
 <h2>Aucun envoi vers nos serveurs</h2>
 <p>
   L'application n'effectue aucune communication réseau avec nos serveurs ou ceux
-  de tiers. Il n'y a aucun serveur, aucun cloud, aucune synchronisation. Vos
-  données ne quittent jamais votre téléphone.
+  de tiers. Il n'y a aucun serveur, aucun cloud, aucune synchronisation. Vos données ne quittent votre téléphone que si vous choisissez de les envoyer vous-même (voir « Liens de partage »).
 </p>
 
 <h2>Aucun compte requis</h2>
@@ -54,14 +53,44 @@
 
 <h2>Permissions Android demandées</h2>
 <p>
-  L'application demande la permission suivante :
+  L'application demande les permissions suivantes :
 </p>
 <ul>
   <li><strong>Notifications</strong> — uniquement si vous activez les rappels
   dans les paramètres. Les notifications sont planifiées localement par
-  l'OS Android et ne nécessitent aucune connexion réseau ; aucune donnée n'est
-  envoyée.</li>
+  l'OS Android et ne nécessitent aucune connexion réseau ; aucune donnée n'est envoyée.</li>
+<li><strong>Référence d'installation Google Play</strong> — permet de lire sur
+l'appareil d'où vient l'installation (voir « Liens de partage »). Aucune invite
+à l'écran, aucune donnée envoyée.</li>
 </ul>
+
+<h2>Liens de partage (facultatif)</h2>
+<p>
+Vous pouvez inviter quelqu'un de votre foyer avec un message que <strong>vous</strong>
+envoyez par l'application de votre choix (feuille de partage d'Android, ou copier-coller).
+Rien n'est envoyé tant que vous n'appuyez pas sur un bouton de partage. Le message contient :
+</p>
+<ul>
+<li>un lien (<code>https://pixelmore.app/chargementale/j/?m=invitation</code>), qui ne
+transporte <strong>aucune donnée de votre foyer</strong> ;</li>
+<li>un code qui contient une copie de votre foyer : les réglages (dont les prénoms), les
+tâches et l'historique, sans les photos. Ce code est mis en forme mais <strong>n'est pas
+chiffré</strong> : toute personne qui reçoit le message peut l'ouvrir. Il transite par le
+service de messagerie que vous avez choisi, qui a ses propres règles.</li>
+</ul>
+<p>
+Si Charge Mentale est installé chez la personne invitée, le lien ouvre directement
+l'application, qui n'envoie rien. Sinon, le lien ouvre une page de pixelmore.app qui redirige
+vers la fiche Google Play ; l'hébergeur du site (OVH) enregistre alors les journaux techniques
+habituels d'un serveur web (adresse IP, date).
+</p>
+<p>
+Sur une installation neuve, tant que l'accueil de départ n'est pas terminé, l'application lit,
+<strong>sur l'appareil</strong>, la <strong>référence d'installation</strong> fournie par
+Google Play (Play Install Referrer), uniquement pour savoir si vous venez d'une invitation.
+Elle ne contient aucune information personnelle (nom de l'application et origine du lien).
+L'application ne l'envoie nulle part et ne la conserve pas.
+</p>
 
 <h2>Suppression de vos données</h2>
 <p>
