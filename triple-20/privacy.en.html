@@ -21,17 +21,16 @@
 <body>
 
 <h1>Triple <span>20</span> — Privacy Policy</h1>
-<p class="meta">Last updated: September 23, 2026 · Version 1.1 · <code>com.hfc.flechette</code></p>
+<p class="meta">Last updated: December 18, 2026 · Version 1.2 · <code>com.hfc.flechette</code></p>
 
 <p>This policy applies to the Android app <strong>Triple 20</strong> ("Triple 20 – Darts
 Scoreboard" on Google Play, <code>com.hfc.flechette</code>), published on Google Play by
 <strong>PIXELMORE</strong> (Hugo Ferreira).</p>
 
-<h2>No account, no data collected by us</h2>
-<p>PIXELMORE collects no personal data through Triple 20. The app asks for no account, no
-sign-up, no email address and no phone number. It does not identify you, and we receive
-nothing from your device. Only one third party is involved: Google, for the ads described
-below.</p>
+<h2>No account</h2>
+<p>The app asks for no account, sign-up, email address or phone number. Google provides
+ advertising and, depending on your consent choices, the analytics described below.
+ PIXELMORE can access aggregated usage and monetization reports in Firebase and AdMob.</p>
 
 <h2>Your game data stays with you</h2>
 <p>The player names you save, your games, your statistics and your settings are stored only in
@@ -40,12 +39,35 @@ any server of the app, which has none. The one exception is up to you: if Androi
 turned on on your phone, Android includes them, as it does for any app's data, in your Google
 account backup, which we have no access to.</p>
 
-<h2>Network access: for ads only</h2>
+<h2>Network access: ads and analytics</h2>
 <p>Triple 20 works entirely offline. Since version 1.1.0, it connects to the internet for
-advertising, and for nothing else: at each launch, to ask Google whether consent is required
+advertising and, since version 1.1.2 and depending on your consent, for analytics: at each launch, to ask Google whether consent is required
 and then start the ad service; at the start of a game, to prepare the ad shown when it ends.
 Without a connection, in airplane mode for example, no ad is shown and the app behaves exactly
 the same.</p>
+
+<h2>Audience measurement (Google Analytics for Firebase)</h2>
+<p>Since version 1.1.2 (October 2026), the app includes the <strong>Google Analytics for
+ Firebase</strong> SDK. It measures how the app and its ads are used, from automatic events:
+ first open, sessions and their length, screens viewed, app updates, ad impressions. To do so it
+ processes an <strong>installation identifier</strong> specific to the app (Firebase app instance
+ ID), device and app information (model, Android version, language, app version), your IP
+ address, from which Google derives an <strong>approximate location</strong> (country, region)
+ without storing the address, where the install came from (for example the Google Play listing)
+ and, if you allow it, the advertising ID. <strong>No player name, score, game history or profile
+ is sent</strong>: the app logs no event of its own.</p>
+<p><strong>Purpose</strong>: knowing how many people use the app, on which devices and in which
+ countries, and measuring ad revenue, in order to improve it. PIXELMORE only sees aggregated
+ reports in Firebase. Google processes this data on our behalf and keeps it for at most 14
+ months.</p>
+<p><strong>Consent</strong>: collection is turned off when the app starts. It is turned on only
+ when the four choices reported by Google's consent form (ad storage, ad user data, ad
+ personalisation, analytics storage) are granted, or report that they do not apply, as outside
+ the European Economic Area, the United Kingdom and Switzerland. A single refusal turns it off,
+ and you can change your mind at any time from Settings → "Ad privacy", where that form is
+ offered. The game remains fully usable offline.</p>
+<p>Data may be processed on Google servers outside the European Union. See
+ <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
 
 <h2>Advertising (Google AdMob)</h2>
 <p>Triple 20 shows <strong>one full-screen ad (interstitial)</strong> at a single moment: when
@@ -79,6 +101,8 @@ You can accept, <strong>refuse</strong> ("Do not consent") or choose purpose by 
   on your device to personalise and measure ads.</li>
   <li><strong>If you refuse</strong>, the app works exactly the same; Google then only serves
   non-personalised or limited ads, chosen without your profile.</li>
+  <li><strong>Audience measurement</strong>, described above, is only turned on if every purpose
+  is granted: a single refusal turns it off.</li>
 </ul>
 <p><strong>You can change your mind at any time</strong>, as easily as you gave your answer:
 <strong>Settings → "Ad privacy"</strong> reopens the same form. Your new answer applies at
@@ -87,25 +111,29 @@ choices. This entry appears where the regulations require it. Everywhere, you ca
 delete your advertising ID in Android settings (Privacy → Ads; the exact wording varies by
 phone).</p>
 
-<h2>No other trackers, no analytics</h2>
-<p>Apart from the advertising described above, there is no analytics tool (no Google
-Analytics, no Firebase), no crash reporting and no other third-party tracking library. No data
-is sold, rented or passed on to data brokers.</p>
+<h2>No other tracking service</h2>
+<p>No tracking or crash reporting service is integrated apart from AdMob and Firebase
+ Analytics described above. No data is sold or rented to data brokers.</p>
 
 <h2>Android permissions</h2>
 <p>The app uses no sensitive permission: no camera, no microphone, no location, no contacts,
-no storage, no notifications. The permissions it declares all serve advertising, apart from
+no storage, no notifications. The permissions it declares serve advertising and analytics, apart from
 one internal permission:</p>
 <ul>
   <li><strong>Internet</strong> (<code>INTERNET</code>) and <strong>network state</strong>
-  (<code>ACCESS_NETWORK_STATE</code>) — loading and showing ads. No game data goes through
+  (<code>ACCESS_NETWORK_STATE</code>) — loading ads and sending permitted Analytics events. No game data goes through
   this connection.</li>
   <li><strong>Advertising ID and Android advertising services</strong>
   (<code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>,
   <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>) — added by
   the Google Mobile Ads SDK, within the limits of your consent.</li>
   <li><strong>Background tasks</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)
-  — added by the Android WorkManager library, which the ad SDK uses.</li>
+  — added by the Android WorkManager library, which Google's SDKs use.</li>
+  <li><strong>Install source and Google Play licensing</strong>
+  (<code>com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</code>,
+  <code>com.android.vending.CHECK_LICENSE</code>) — added by the Google Analytics for Firebase
+  SDK, to know where the install came from; they grant access to nothing else on your
+  phone.</li>
   <li><strong>Internal permission</strong>
   (<code>com.hfc.flechette.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>) — declared
   automatically by the Android AndroidX library and specific to the app: it keeps the app's
@@ -122,13 +150,16 @@ permanently removes the game data from the phone. If Android backup is turned on
 remain in your Google account backup and come back when you reinstall; you manage it in your
 phone's backup settings. The data Google
 processes for advertising is not in our hands: reset or delete your advertising ID in Android
-settings, and address your requests to Google.</p>
+settings, and address your requests to Google. Audience measurement data is only tied to the
+installation identifier: refusing measurement stops the collection, reinstalling creates a new
+identifier, and Google deletes the old data at the end of its retention period.</p>
 
 <h2>Your rights</h2>
 <p>We hold no data that could identify you: your game data stays with you, and the
-advertising data is held by Google, tied to an advertising ID, never to your name. Under the
+advertising data is held by Google, tied to an advertising ID, never to your name; audience measurement is only tied to an
+installation identifier, and we only see totals. Under the
 GDPR, you have the right of access, rectification, erasure and objection. Where the law
-requires it (European Economic Area, United Kingdom, Switzerland), advertising rests on your
+requires it (European Economic Area, United Kingdom, Switzerland), advertising and audience measurement rest on your
 <strong>consent</strong>, which you can withdraw at any time from Settings → "Ad privacy".
 Requests about the data Google processes for advertising should be addressed to Google; for
 any other question, write to us at the address below. You may also lodge a complaint with the
@@ -140,18 +171,17 @@ one in your country.</p>
 Google Play starts at 13. The content itself is rated for everyone (PEGI 3), and ads are
 limited to the "everyone" content rating. The app has no account, no in-app purchase and no
 exchange between players.</p>
-<p>We collect no data at all, and therefore none from a child; only advertising goes through
-Google, under its own rules. If you are a parent or legal guardian and have a question, write
+<p>The Google AdMob and Firebase Analytics services described above follow the
+applicable consent choices. If you are a parent or legal guardian and have a question, write
 to us at the address below.</p>
 
 <h2>Changes</h2>
-<p>Any change to this policy will be published on this page, with a new update date. This
-version 1.1 of September 23, 2026 replaces version 1.0 of August 24, 2026, which described an
-app with no ads and no network access: that description became inaccurate with the Google
-AdMob ads and the consent form introduced in version 1.1.0 of the app. Game data, for its
-part, stays with you as before; this version only makes clear that Android backup, if you have
-turned it on, may keep a copy of it in your Google account. Version 1.0.0 of the app contains no ads and does not
-access the internet.</p>
+<p>Any change to this policy is published on this page, with a new update date. This version
+1.2 of December 18, 2026 replaces version 1.1 of September 23, 2026, which stated that no
+audience measurement tool was included: that has been inaccurate since version 1.1.2 of the app
+(October 2026), which contains Google Analytics for Firebase, described above. Version 1.1 itself
+replaced version 1.0 of August 24, 2026, written for an app with no ads and no network access
+(version 1.0.0). Game data, for its part, stays with you.</p>
 
 <h2>Contact</h2>
 <p>Publisher: PIXELMORE (Hugo Ferreira), for the app "Triple 20"

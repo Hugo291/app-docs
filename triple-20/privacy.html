@@ -21,17 +21,17 @@
 <body>
 
 <h1>Triple <span>20</span> — Politique de confidentialité</h1>
-<p class="meta">Dernière mise à jour : 23 septembre 2026 · Version 1.1 · <code>com.hfc.flechette</code></p>
+<p class="meta">Dernière mise à jour : 18 décembre 2026 · Version 1.2 · <code>com.hfc.flechette</code></p>
 
 <p>Cette politique s'applique à l'application Android <strong>Triple 20</strong> (« Triple 20 : score
 fléchettes » sur Google Play, <code>com.hfc.flechette</code>), publiée sur Google Play par
 <strong>PIXELMORE</strong> (Hugo Ferreira).</p>
 
-<h2>Aucun compte, aucune donnée collectée par nous</h2>
-<p>PIXELMORE ne collecte aucune donnée personnelle par Triple 20. L'application ne demande ni
-compte, ni inscription, ni adresse e-mail, ni numéro de téléphone. Elle ne vous identifie pas,
-et nous ne recevons rien de votre appareil. Un seul tiers intervient : Google, pour la
-publicité décrite plus bas.</p>
+<h2>Aucun compte</h2>
+<p>L'application ne demande ni compte, ni inscription, ni adresse e-mail, ni numéro de
+ téléphone. Google intervient pour la publicité et, selon vos choix de consentement,
+ pour la mesure d'audience décrite ci-dessous. PIXELMORE accède aux rapports agrégés
+ d'utilisation et de monétisation dans Firebase et AdMob.</p>
 
 <h2>Vos données de jeu restent chez vous</h2>
 <p>Les prénoms des joueurs que vous enregistrez, vos parties, vos statistiques et vos réglages
@@ -41,12 +41,39 @@ comporte pas. Seule exception, qui dépend de vous : si la sauvegarde Android es
 votre téléphone, Android les inclut, comme les données de toute application, dans la
 sauvegarde de votre compte Google, à laquelle nous n'avons pas accès.</p>
 
-<h2>Connexion réseau : pour la publicité seulement</h2>
+<h2>Connexion réseau : publicité et mesure d’audience</h2>
 <p>Triple 20 fonctionne intégralement hors ligne. Depuis la version 1.1.0, elle se connecte à
-Internet pour la publicité, et pour elle seule : à chaque lancement, pour demander à Google si
+Internet pour la publicité et, depuis la version 1.1.2, selon votre consentement, pour la mesure d’audience : à chaque lancement, pour demander à Google si
 un consentement est requis puis démarrer le service publicitaire ; au début d'une partie, pour
 préparer l'annonce affichée à sa fin. Sans connexion, en mode avion par exemple, aucune
 publicité ne s'affiche et l'application se comporte exactement de la même façon.</p>
+
+<h2>Mesure d'audience (Google Analytics pour Firebase)</h2>
+<p>Depuis la version 1.1.2 (octobre 2026), l'application intègre le SDK <strong>Google Analytics
+ pour Firebase</strong>. Il mesure l'utilisation de l'application et des annonces à partir
+ d'événements automatiques : première ouverture, sessions et leur durée, écrans affichés, mises à
+ jour de l'application, impressions publicitaires. Il traite pour cela un <strong>identifiant
+ d'installation</strong> propre à l'application (identifiant d'instance Firebase), des
+ informations sur l'appareil et l'application (modèle, version d'Android, langue, version de
+ l'application), l'adresse IP, dont Google déduit une <strong>localisation approximative</strong>
+ (pays, région) sans la conserver, la provenance de l'installation (par exemple la fiche Google
+ Play) et, si vous l'autorisez, l'identifiant publicitaire. <strong>Aucun prénom de joueur, score,
+ historique de partie ni profil n'est envoyé</strong> : l'application n'enregistre aucun
+ événement qui lui soit propre.</p>
+<p><strong>Finalité</strong> : savoir combien de personnes utilisent l'application, sur quels
+ appareils et dans quels pays, et mesurer les revenus publicitaires, pour l'améliorer. PIXELMORE
+ n'en voit que des rapports agrégés dans Firebase. Google traite ces données pour notre compte et
+ les conserve au plus 14 mois.</p>
+<p><strong>Consentement</strong> : la collecte est coupée au démarrage de l'application. Elle ne
+ s'active que lorsque les quatre choix transmis par le formulaire de consentement de Google
+ (stockage et usage des données publicitaires, personnalisation, stockage Analytics) sont
+ accordés, ou indiquent qu'ils ne s'appliquent pas, comme hors de l'Espace économique européen,
+ du Royaume-Uni et de la Suisse. Un seul refus suffit à la couper, et vous pouvez changer d'avis à
+ tout moment depuis Réglages → « Confidentialité des publicités », là où ce formulaire est
+ proposé. Le jeu reste entièrement utilisable hors ligne.</p>
+<p>Les données peuvent être traitées sur les serveurs Google hors de l'Union européenne.
+ Consultez les <a href="https://policies.google.com/privacy">règles de confidentialité
+ de Google</a>.</p>
 
 <h2>Publicité (Google AdMob)</h2>
 <p>Triple 20 affiche <strong>une publicité plein écran (interstitiel)</strong> à un seul moment :
@@ -83,6 +110,8 @@ consentir ») ou choisir finalité par finalité (« Gérer les options »).</p>
   <li><strong>Si vous refusez</strong>, l'application fonctionne exactement de la même façon ;
   Google ne diffuse alors que des annonces non personnalisées ou limitées, choisies sans votre
   profil.</li>
+  <li><strong>La mesure d'audience</strong> décrite plus haut ne s'active que si toutes les
+  finalités sont accordées : un seul refus la coupe.</li>
 </ul>
 <p><strong>Vous pouvez revenir sur votre choix à tout moment</strong>, aussi simplement que vous
 l'avez donné : <strong>Réglages → « Confidentialité des publicités »</strong> rouvre le même
@@ -92,25 +121,30 @@ réglementation l'exige. Partout, vous pouvez aussi réinitialiser ou supprimer 
 publicitaire dans les paramètres Android (Confidentialité → Annonces ; l'intitulé exact varie
 selon le téléphone).</p>
 
-<h2>Aucun autre traceur, aucune analyse d'usage</h2>
-<p>En dehors de la publicité décrite ci-dessus, il n'y a ni outil de mesure d'audience (ni
-Google Analytics, ni Firebase), ni rapport de plantage, ni autre bibliothèque tierce de suivi.
-Aucune donnée n'est vendue, louée ni transmise à des courtiers en données.</p>
+<h2>Pas d'autre service de suivi</h2>
+<p>En dehors d'AdMob et de Firebase Analytics décrits ci-dessus, aucun service de
+ suivi ni de rapport de plantage n'est intégré. Aucune donnée n'est vendue ou louée
+ à des courtiers en données.</p>
 
 <h2>Autorisations Android</h2>
 <p>L'application n'utilise aucune autorisation sensible : ni caméra, ni microphone, ni
 localisation, ni contacts, ni stockage, ni notifications. Celles qu'elle déclare servent
-toutes à la publicité, à une autorisation interne près :</p>
+à la publicité et à la mesure d’audience, à une autorisation interne près :</p>
 <ul>
   <li><strong>Internet</strong> (<code>INTERNET</code>) et <strong>état du réseau</strong>
-  (<code>ACCESS_NETWORK_STATE</code>) — charger et afficher les annonces. Aucune donnée de jeu
+  (<code>ACCESS_NETWORK_STATE</code>) — charger les annonces et transmettre les événements Analytics autorisés. Aucune donnée de jeu
   ne passe par cette connexion.</li>
   <li><strong>Identifiant publicitaire et services publicitaires d'Android</strong>
   (<code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>,
   <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>) — ajoutées
   par le SDK Google Mobile Ads, dans les limites de votre consentement.</li>
   <li><strong>Tâches de fond</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)
-  — ajoutées par la bibliothèque Android WorkManager, qu'utilise le SDK publicitaire.</li>
+  — ajoutées par la bibliothèque Android WorkManager, qu'utilisent les SDK de Google.</li>
+  <li><strong>Provenance de l'installation et licence Google Play</strong>
+  (<code>com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</code>,
+  <code>com.android.vending.CHECK_LICENSE</code>) — ajoutées par le SDK Google Analytics pour
+  Firebase, pour savoir d'où vient l'installation ; elles ne donnent accès à rien d'autre sur votre
+  téléphone.</li>
   <li><strong>Autorisation interne</strong>
   (<code>com.hfc.flechette.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>) — déclarée d'office
   par la bibliothèque Android AndroidX et propre à l'application : elle garde ses messages
@@ -128,13 +162,17 @@ téléphone. Si la sauvegarde Android est activée, une copie peut subsister dan
 votre compte Google et revenir à la réinstallation ; elle se gère dans les paramètres de
 sauvegarde de votre téléphone. Les données traitées par Google pour la publicité
 ne sont pas entre nos mains : réinitialisez ou supprimez l'identifiant publicitaire dans les
-paramètres Android, et adressez vos demandes à Google.</p>
+paramètres Android, et adressez vos demandes à Google. Les données de mesure d'audience ne sont
+rattachées qu'à l'identifiant d'installation : refuser la mesure arrête la collecte, une
+réinstallation crée un nouvel identifiant, et Google efface les anciennes données au terme de leur
+durée de conservation.</p>
 
 <h2>Vos droits</h2>
 <p>Nous ne détenons aucune donnée permettant de vous identifier : vos données de jeu restent chez
 vous, et celles de la publicité sont détenues par Google, rattachées à un
-identifiant publicitaire, jamais à votre nom. Conformément au RGPD, vous disposez d'un droit
-d'accès, de rectification, d'effacement et d'opposition. La publicité repose, là où la loi
+identifiant publicitaire, jamais à votre nom ; la mesure d'audience n'est rattachée qu'à un
+identifiant d'installation, et nous n'en voyons que des totaux. Conformément au RGPD, vous disposez d'un droit
+d'accès, de rectification, d'effacement et d'opposition. La publicité et la mesure d'audience reposent, là où la loi
 l'exige (Espace économique européen, Royaume-Uni, Suisse), sur votre
 <strong>consentement</strong>, que vous pouvez retirer à tout moment depuis Réglages →
 « Confidentialité des publicités ». Les demandes portant sur les données traitées par Google
@@ -148,19 +186,18 @@ de votre pays.</p>
 déclarée sur Google Play commence à 13 ans. Le contenu, lui, est classé tous publics
 (PEGI 3), et les annonces sont limitées au classement « tous publics ». L'application ne
 comporte ni compte, ni achat intégré, ni échange entre joueurs.</p>
-<p>Nous ne collectons aucune donnée, et donc aucune auprès d'un enfant ; seule la publicité
-passe par Google, selon ses propres règles. Si vous êtes parent ou responsable légal et avez
+<p>Les services Google AdMob et Firebase Analytics décrits ci-dessus suivent les choix
+de consentement applicables. Si vous êtes parent ou responsable légal et avez
 une question, écrivez-nous à l'adresse indiquée plus bas.</p>
 
 <h2>Modifications</h2>
-<p>Toute évolution de cette politique sera publiée sur cette page, avec une nouvelle date de
-mise à jour. Cette version 1.1 du 23 septembre 2026 remplace la version 1.0 du 24 août 2026,
-qui décrivait une application sans publicité ni connexion réseau : cette description est
-devenue inexacte avec la publicité Google AdMob et le formulaire de consentement arrivés dans
-la version 1.1.0 de l'application. Les données de jeu, elles, restent comme avant chez vous ;
-cette version précise seulement que la sauvegarde Android, si vous l'avez activée, peut en
-garder une copie dans votre compte Google. La version 1.0.0 de l'application ne contient aucune publicité et n'accède pas à
-Internet.</p>
+<p>Toute évolution de cette politique est publiée sur cette page, avec une nouvelle date de
+mise à jour. Cette version 1.2 du 18 décembre 2026 remplace la version 1.1 du 23 septembre 2026,
+qui affirmait qu'aucun outil de mesure d'audience n'était intégré : c'est inexact depuis la
+version 1.1.2 de l'application (octobre 2026), qui contient Google Analytics pour Firebase, décrit
+ci-dessus. La version 1.1 remplaçait elle-même la version 1.0 du 24 août 2026, écrite pour une
+application sans publicité ni connexion réseau (version 1.0.0). Les données de jeu, elles,
+restent chez vous.</p>
 
 <h2>Contact</h2>
 <p>Éditeur : PIXELMORE (Hugo Ferreira), pour l'application « Triple 20 »
