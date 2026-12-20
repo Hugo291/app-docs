@@ -20,7 +20,7 @@
 <body>
 
 <h1>Embouteillage — Privacy Policy</h1>
-<p class="meta">Last updated: October 12, 2026 · Version 2.0 (app 1.8.0 and later)</p>
+<p class="meta">Last updated: December 20, 2026 · Version 2.1 (app 1.20.0 and later)</p>
 
 <p>
   Embouteillage is a sliding-block vehicle puzzle played offline, with no account.
@@ -30,10 +30,10 @@
 
 <h2>What the app does not do</h2>
 <p>
-  <strong>No account is required.</strong> We run no server: nothing you do in the game is
-  sent to us. <strong>The app itself does not collect any personal data</strong>: it does
+  <strong>No account is required.</strong> Apart from the anonymous progress count described below (which
+  you can turn off), nothing you do in the game is sent to us. <strong>The app itself does not collect any personal data</strong>: it does
   not access your contacts, location, photos, microphone or camera, and it contains
-  <strong>no analytics</strong> (no Google Analytics, no Firebase, nothing of the kind).
+  <strong>no analytics</strong> (no Google Analytics, no Firebase Analytics, nothing of the kind).
   The whole game — the levels, the daily hint, your progress — works
   <strong>without a connection</strong>.
 </p>
@@ -105,13 +105,35 @@
   is governed by <a href="https://policies.google.com/privacy">Google's privacy policy</a>.
 </p>
 
+<h2>Anonymous progress count</h2>
+<p>Since version 1.20, to learn at which level new players stop, the game sends a few steps of your game, each one only
+once. Only games started with version 1.20 or later are counted. This count is on by default; you can turn it off at any
+time in Settings → "Help improve the game". Once off, nothing more is sent.</p>
+<ul>
+  <li><strong>What is sent</strong>: the first start and the first win of each of the 40 free levels (with the stars and
+  move count of that win); the start and the end of the tutorial; the first introduction of each piece; the first opening
+  of the "Hints" sheet and of the shop; the first hint used, the first video watched for a hint, the first pack bought and
+  the purchase of the 240 levels; the first daily challenge started and won; the level 41 screen. Each step carries the
+  week your game started (for example 2026-W52) and the arrival time given by the server. Nothing else.</li>
+  <li><strong>Anonymous</strong>: no account, no name, no device, game or advertising identifier is attached. Each step
+  carries its own random number: even two steps from the same phone cannot be linked together.</li>
+  <li><strong>Where</strong>: in a <strong>Google Cloud Firestore</strong> database hosted in Europe, which Google
+  provides to PIXELMORE as a processor. It is sent directly, with no Firebase module in the app. As with any exchange on
+  the Internet, the connection itself gives Google the IP address and technical information, processed by Google under
+  its terms; the IP address is not stored in the database. The app cannot read the steps back.</li>
+  <li><strong>Offline</strong>: steps played without a connection wait on the device and leave with the first successful
+  send.</li>
+  <li><strong>What it is for</strong>: PIXELMORE counts, week by week, how many new players start and win each level, to
+  make the game clearer. These figures are neither sold nor shared with other third parties.</li>
+</ul>
+
 <h2>Android permissions</h2>
 <p>
   No sensitive permission (no location, contacts, photos, microphone, camera or shared
   storage). The app declares only:
 </p>
 <ul>
-  <li><strong>INTERNET</strong> and <strong>ACCESS_NETWORK_STATE</strong> — used by Google's advertising module and by Google Play; the game itself does not need them;</li>
+  <li><strong>INTERNET</strong> and <strong>ACCESS_NETWORK_STATE</strong> — used by Google's advertising module, by Google Play and by the anonymous progress count; the game plays offline;</li>
   <li><strong>com.google.android.gms.permission.AD_ID</strong> — lets Google read the advertising ID for rewarded videos;</li>
   <li><strong>com.android.vending.BILLING</strong> — Google Play billing, for the purchases described above.</li>
 </ul>
@@ -128,10 +150,11 @@
   <li><strong>Your progress</strong> — levels completed, stars earned, best move count per level.</li>
   <li><strong>Games in progress</strong> — one per level: board, move history, timer and hint state, so you resume exactly where you left off.</li>
   <li><strong>The hint economy</strong> — whether today's free hint was used, videos watched today, hint balance bought or earned, identifiers of purchases already credited.</li>
+  <li><strong>The anonymous progress count</strong> — the week your game started, the steps already counted and those waiting for the network.</li>
   <li><strong>The purchase flag</strong> — a simple "purchased" marker once all 240 levels have been unlocked.</li>
 </ul>
 <p>
-  The app sends this data nowhere.
+  Apart from the anonymous count steps described above, the app sends this data nowhere.
 </p>
 
 <h2>Deleting your data</h2>
@@ -142,6 +165,8 @@
   purchase stays attached to your Google Play account and can be restored after a
   reinstall. For data processed by Google (advertising, payment), use your Google account
   tools: <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com</a>.
+  Anonymous count steps already sent cannot be linked to anyone, so they can neither be
+  found nor deleted one by one.
 </p>
 
 <h2>Children</h2>

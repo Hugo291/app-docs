@@ -20,7 +20,7 @@
 <body>
 
 <h1>Embouteillage — Politique de confidentialité</h1>
-<p class="meta">Dernière mise à jour : 12 octobre 2026 · Version 2.0 (application 1.8.0 et suivantes)</p>
+<p class="meta">Dernière mise à jour : 20 décembre 2026 · Version 2.1 (application 1.20.0 et suivantes)</p>
 
 <p>
   Embouteillage est un casse-tête de glissement de véhicules qui se joue hors ligne,
@@ -30,12 +30,12 @@
 
 <h2>Ce que l'application ne fait pas</h2>
 <p>
-  <strong>Aucun compte n'est demandé.</strong> Nous n'avons aucun serveur : rien de ce
-  que vous faites dans le jeu n'est envoyé chez nous. <strong>L'application elle-même
+  <strong>Aucun compte n'est demandé.</strong> Hormis le compte anonyme de la progression décrit plus bas
+  (désactivable), rien de ce que vous faites dans le jeu n'est envoyé chez nous. <strong>L'application elle-même
   ne collecte aucune donnée personnelle</strong> : elle n'accède ni à vos contacts, ni à
   votre position, ni à vos photos, ni au microphone, ni à l'appareil photo, et elle ne
   contient <strong>aucun outil de mesure d'audience</strong> (ni Google Analytics, ni
-  Firebase, ni aucun autre). Le jeu entier — les niveaux, les indices du jour, la
+  Firebase Analytics, ni aucun autre). Le jeu entier — les niveaux, les indices du jour, la
   progression — fonctionne <strong>sans connexion</strong>.
 </p>
 <p>
@@ -114,13 +114,40 @@
   par la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>.
 </p>
 
+<h2>Compte anonyme de la progression</h2>
+<p>Depuis la version 1.20, pour savoir à quel niveau les nouveaux joueurs s'arrêtent, le jeu envoie, une seule fois
+chacune, quelques étapes de votre partie. Seules les parties commencées avec la version 1.20 ou une version suivante sont
+comptées. Ce compte est allumé au départ ; vous l'éteignez à tout moment dans Réglages → « Aider à améliorer le jeu ».
+Éteint, plus rien n'est envoyé.</p>
+<ul>
+  <li><strong>Ce qui est envoyé</strong> : le premier lancement et la première réussite de chacun des 40 niveaux
+  gratuits (avec les étoiles et le nombre de coups de cette réussite) ; le début et la fin du tutoriel ; la première
+  présentation de chaque pièce ; la première ouverture de la feuille « Indices » et de la boutique ; le premier indice
+  utilisé, la première vidéo regardée contre un indice, le premier pack acheté et l'achat des 240 niveaux ; le premier défi
+  du jour lancé et réussi ; l'écran du niveau 41. Chaque étape porte la semaine où votre partie a commencé (par exemple
+  2026-W52) et l'heure d'arrivée donnée par le serveur. Rien d'autre.</li>
+  <li><strong>Anonyme</strong> : aucun compte, aucun nom, aucun identifiant d'appareil, de partie ou de publicité n'est
+  joint. Chaque étape porte son propre numéro tiré au hasard : même deux étapes venues du même téléphone ne peuvent pas
+  être reliées entre elles.</li>
+  <li><strong>Où</strong> : dans une base <strong>Google Cloud Firestore</strong>, hébergée en Europe, que Google fournit
+  à PIXELMORE comme prestataire. L'envoi se fait directement, sans aucun module Firebase dans l'application. Comme pour
+  tout échange sur Internet, la connexion elle-même transmet à Google l'adresse IP et des informations techniques,
+  traitées par Google selon ses conditions ; l'adresse IP n'est pas enregistrée dans la base. L'application ne peut pas
+  relire les envois.</li>
+  <li><strong>Hors ligne</strong> : les étapes jouées sans connexion attendent sur l'appareil et partent au premier envoi
+  réussi.</li>
+  <li><strong>À quoi ça sert</strong> : PIXELMORE compte, semaine par semaine, combien de nouveaux joueurs lancent et
+  réussissent chaque niveau, pour rendre le jeu plus clair. Ces chiffres ne sont ni vendus, ni partagés avec d'autres
+  tiers.</li>
+</ul>
+
 <h2>Permissions Android</h2>
 <p>
   Aucune permission sensible (ni localisation, ni contacts, ni photos, ni microphone, ni
   appareil photo, ni stockage partagé). L'application déclare uniquement :
 </p>
 <ul>
-  <li><strong>INTERNET</strong> et <strong>ACCESS_NETWORK_STATE</strong> — utilisées par le module publicitaire de Google et par Google Play ; le jeu lui-même n'en a pas besoin ;</li>
+  <li><strong>INTERNET</strong> et <strong>ACCESS_NETWORK_STATE</strong> — utilisées par le module publicitaire de Google, par Google Play et par le compte anonyme de la progression ; le jeu se joue sans connexion ;</li>
   <li><strong>com.google.android.gms.permission.AD_ID</strong> — accès de Google à l'identifiant publicitaire pour les vidéos récompensées ;</li>
   <li><strong>com.android.vending.BILLING</strong> — facturation Google Play, pour les achats décrits ci-dessus.</li>
 </ul>
@@ -137,10 +164,11 @@
   <li><strong>Votre progression</strong> — niveaux terminés, étoiles obtenues, meilleur nombre de coups par niveau.</li>
   <li><strong>Les parties en cours</strong> — une par niveau : plateau, historique des coups, chronomètre et indice, pour reprendre exactement où vous en étiez.</li>
   <li><strong>L'économie d'indices</strong> — indice gratuit du jour utilisé ou non, nombre de vidéos regardées aujourd'hui, stock d'indices acheté ou gagné, identifiants des achats déjà crédités.</li>
+  <li><strong>Le compte anonyme de la progression</strong> — la semaine où votre partie a commencé, les étapes déjà comptées et celles qui attendent le réseau.</li>
   <li><strong>L'indicateur d'achat</strong> — un simple marqueur « acheté » lorsque les 240 niveaux ont été débloqués.</li>
 </ul>
 <p>
-  L'application n'envoie ces données nulle part.
+  Hormis les étapes du compte anonyme décrit plus haut, l'application n'envoie ces données nulle part.
 </p>
 
 <h2>Suppression de vos données</h2>
@@ -152,6 +180,8 @@
   et peut être restauré après une réinstallation. Pour les données traitées par Google
   (publicité, paiement), utilisez les outils de votre compte Google :
   <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com</a>.
+  Les étapes du compte anonyme déjà envoyées ne peuvent être reliées à personne, donc ni
+  retrouvées ni effacées une à une.
 </p>
 
 <h2>Les enfants</h2>
