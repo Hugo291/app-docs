@@ -1,133 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bon séjour — Privacy Policy</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Bon séjour</title>
 <style>
-  :root { --ink: #1F1D1A; --paper: #FAF8F5; --mute: #6B655C; --faint: #E8DCC8; --accent: #2D6A5A; }
-  * { box-sizing: border-box; }
-  body { background: var(--paper); color: var(--ink); font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 24px 80px; line-height: 1.6; }
-  h1 { font-weight: 600; letter-spacing: -0.5px; margin-bottom: 4px; font-size: 32px; color: var(--accent); }
-  .meta { color: var(--mute); font-size: 14px; margin-bottom: 40px; }
-  h2 { font-weight: 600; letter-spacing: -0.3px; margin: 36px 0 8px; font-size: 20px; }
-  p, li { color: var(--ink); font-size: 16px; }
-  a { color: var(--accent); }
-  hr { border: none; border-top: 1px solid var(--faint); margin: 48px 0; }
-  .footer { color: var(--mute); font-size: 13px; font-style: italic; }
+  :root { --creme:#FAF8F5; --encre:#1F1D1A; --gris:#6B655C; --vert:#2D6A5A;
+           --bord:rgba(31,29,26,.12); }
+  body { margin:0; padding:48px 20px 96px; background:var(--creme);
+          color:var(--encre); font:16px/1.65 -apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:44rem; margin:0 auto; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 .6em; font-weight:600; }
+  h2 { font-size:1.15rem; margin:2.4em 0 .5em; color:var(--vert); font-weight:600; }
+  p, li { color:#332F2A; }
+  ul { padding-left:1.2em; }
+  li { margin:.35em 0; }
+  code { background:rgba(45,106,90,.09); padding:.1em .35em; border-radius:4px;
+          font-size:.9em; }
+  strong { font-weight:600; }
+  table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.95rem; }
+  th, td { text-align:left; padding:.6em .7em; border-bottom:1px solid var(--bord);
+            vertical-align:top; }
+  th { color:var(--gris); font-weight:600; }
+  @media (prefers-color-scheme: dark) {
+    :root { --creme:#16181A; --encre:#F0EDE7; --gris:#9A968F; --vert:#3F8A63;
+             --bord:rgba(240,237,231,.14); }
+    p, li { color:#DCD8D1; }
+  }
 </style>
 </head>
 <body>
-
-<h1>Bon séjour — Privacy Policy</h1>
-<p class="meta">Last updated: August 8, 2026 · Version 1.0</p>
-
-<h2>No data collection</h2>
-<p>
-  <strong>Bon séjour collects no personal data.</strong> There is no server, no
-  account, no sign-up. Everything you enter — properties, cards, steps, access codes
-  (wifi, key safe, alarm), photos, translations — is stored in the app's private
-  memory on your phone, in a local Hive database.
-</p>
-
+<main>
+<h1>Privacy Policy — Bon séjour</h1>
+<p><strong>Last updated: December 20, 2026</strong> (app version 1.5.1)</p>
+<p>Bon séjour is an Android app that runs on your phone. It has no account and we run no server. <strong>The app never sends the content of your welcome books — texts, photos, access codes — anywhere by itself.</strong></p>
+<p>Since version 1.5.1, it sends crash reports to Google Firebase and, <strong>only if you agree</strong>, anonymous usage statistics. What is sent, and what never is, is detailed in the "Statistics and crash reports" section.</p>
+<h2>What the app stores, and where</h2>
+<p>Everything you enter — properties, cards, steps, access codes (wifi, key safe, alarm), photos, translations — is stored <strong>in your phone's private memory</strong>, in the space reserved for the app. This data is not transmitted, not backed up elsewhere, and not accessible to the publisher.</p>
+<p>There is no server that could receive it.</p>
 <h2>Photos</h2>
-<p>
-  Photos you add to a card are picked from your gallery, taken with the camera, or
-  imported from your files. They are copied into the app's private storage and used
-  only to compose the printable booklet. No photo is ever sent anywhere.
-</p>
-
+<p>Photos you add to a card are picked from your phone's gallery. They stay on the device and are used only to compose the printable welcome book. No photo is ever sent anywhere by the app.</p>
 <h2>Microphone</h2>
-<p>
-  The app can dictate the steps of a card. The microphone is active only during
-  dictation, at your explicit request, and no audio recording is kept.
-</p>
-<p>
-  <strong>By default, speech recognition is forced offline</strong>: transcription is
-  performed by the speech engine installed on your phone and the audio does not leave
-  the device. If offline recognition does not respond, the app tells you and lets you
-  choose: retry, check the Android settings, or switch to online dictation. It
-  <strong>never</strong> switches on its own.
-</p>
-<p>
-  If you enable online dictation, what you dictate is passed to the Google speech
-  recognition service installed on your phone, which applies its own privacy policy.
-  The entry screen then says so explicitly ("Dictée envoyée à Google"), and the
-  setting can be turned off at any time from the assisted translation screen.
-</p>
-
+<p>The app can dictate the steps of a card. In that case:</p>
+<ul><li>the microphone is active only during dictation, at your explicit request;</li><li><strong>by default</strong>, speech recognition is forced <strong>offline</strong>: transcription is done by the speech engine installed on your phone, and the audio does not leave the device;</li><li>if offline recognition is not installed, the app tells you and offers two choices: install Android's voice pack, or enable <strong>online dictation</strong>. It <strong>never</strong> switches on its own;</li><li>if you enable online dictation, what you dictate is passed to the Google speech recognition service installed on your phone, which applies its own privacy policy. The entry screen then says so explicitly ("Dictée envoyée à Google"), and the setting can be turned off at any time from Settings › AI translation;</li><li>no audio recording is kept by the app.</li></ul>
 <h2>Internet connection</h2>
-<p>
-  The app makes only one kind of connection, and only if you explicitly ask for it:
-  <strong>downloading a translation model</strong> from the Hugging Face platform
-  (huggingface.co).
-</p>
-<p>
-  Like any Internet request, this download exposes your IP address to Hugging Face and
-  its content delivery network, which apply their own privacy policies.
-  <strong>No content from your cards is transmitted</strong>: the request contains only
-  the file being asked for. Once the model is installed, translations are computed on
-  your phone, with no connection.
-</p>
-
+<p>The app makes three kinds of connection. The first two happen only if you trigger them yourself.</p>
+<p><strong>1. Downloading a translation model</strong>, from the Hugging Face platform (<code>huggingface.co</code>). Like any Internet request, it exposes your IP address to Hugging Face and its content delivery network, which apply their own privacy policies. <strong>No content from your cards is transmitted</strong>: the request only asks for the model file. Once the model is installed, translations are computed on your device, with no connection.</p>
+<p><strong>2. Downloading the photos of a welcome book you received</strong>, when the host chose to host them online instead of including them in the file. The app then downloads these images from the addresses the host wrote in the book — a host of their choice, over which we have no control. Your IP address is exposed to that host. This download is announced before the import and happens only once: the photos are then kept on your device.</p>
+<p><strong>3. Google Firebase</strong>, for crash reports and, if you accepted them, usage statistics (next section).</p>
+<p>No other connection exists. The app contacts no server of ours — there is none.</p>
+<h2>Statistics and crash reports</h2>
+<p>The app uses two Google Firebase services. Google acts as a processor: it handles this data on our behalf, does not sell it and does not use it for advertising.</p>
+<p><strong>Crash reports (Firebase Crashlytics) — always on.</strong> If the app crashes, it sends a technical trace: the call stack, the app's state at the time of the crash, the device model, the Android version, free memory and storage, and a randomly generated installation identifier (used to count how many devices are affected). <strong>None of your welcome books' content is included.</strong> Purpose: finding and fixing crashes (legitimate interest: keeping the app working). Retention: 90 days.</p>
+<p><strong>Usage statistics (Google Analytics for Firebase) — only with your consent.</strong> The app asks you once; you can change your mind at any time in Settings › The app › Anonymous usage statistics. Until you answer "Yes", nothing is collected. If you agree, the app sends:</p>
+<ul><li>usage events: opening the app; creating, editing or deleting a property, a card, a code or a translation — <strong>without their content</strong>; printing and sharing the book, with their outcome (succeeded, cancelled, failed); downloading a translation model, with its outcome;</li><li>a few fixed values that describe these events: room type, language, code type (wifi, key safe, alarm, other), translation model and its size;</li><li>the data the service collects by itself: a randomly generated app-instance identifier, the device model, the Android and app versions, the phone's language, session length, and an approximate country or city derived from the masked IP address.</li></ul>
+<p><strong>Never sent</strong>: the names, addresses, texts, steps, photos and codes of your welcome books; Android's advertising ID (its collection is turned off); any account identifier (there is none). Purpose: understanding which features are used and which cause problems (legal basis: your consent). Retention: 2 months.</p>
+<p>Data is encrypted in transit (TLS). It may be processed by Google outside the European Union, under the European Commission's standard contractual clauses. Google's privacy policy: https://policies.google.com/privacy — Firebase privacy: https://firebase.google.com/support/privacy</p>
 <h2>Printing and sharing</h2>
-<p>
-  The A4 booklet is generated on the device, then handed to Android's print or share
-  system. What you do with it afterwards is your choice and depends on the apps you
-  select.
-</p>
-
-<h2>No advertising, no tracking</h2>
-<p>
-  The app contains no advertising, no ad SDK, no advertising identifier, no analytics,
-  and no automatic crash reporting. No data is shared with or sold to third parties.
-</p>
-
-<h2>No cloud backup</h2>
-<p>
-  If you change phone or uninstall the app, your booklets do not follow. That is the
-  accepted consequence of everything above.
-</p>
-
+<p>The A4 welcome book is generated on the device, then handed to Android's print or share system. What you do with it afterwards (print, save, send) is your choice and depends on the apps you select.</p>
+<h2>Sending a welcome book to a guest</h2>
+<p>You can give your welcome book to a guest as a <code>.guestleaf</code> file — the extension keeps the app's original name, a technical identifier rather than a brand: changing it would make books already exchanged unreadable. The app <strong>writes this file on your device and hands it to Android's share sheet</strong>; you choose the app that carries it (messaging, email, Bluetooth…), and that app delivers it. Bon séjour sends nothing itself and has no server a book could go through.</p>
+<p><strong>The file contains no access code.</strong> The wifi password, the key-safe code and the alarm code are not in it — not because a filter removes them, but because the exchange format has no field to carry them. They only leave your device on the book you print.</p>
+<p>The file contains: the property's name, town, address and signature, the cards' text and translations, and the photos. <strong>Exported photos are re-encoded and their EXIF metadata removed</strong> — notably the GPS coordinates phones write into them, which would reveal the property's exact address.</p>
+<p>The file is scrambled so it cannot be read or edited by hand, like a QR code. <strong>This is not encryption</strong> and we do not present it as such: anyone determined could extract its content. That is precisely why no access code is in it.</p>
+<h2>What the app does not do</h2>
+<ul><li>No account, no sign-up, no authentication.</li><li>No advertising, no advertising ID, no advertising tracker.</li><li>No sale of data; no sharing, apart from Google Firebase acting as a processor (see above).</li><li>No usage statistics without your consent.</li><li>No cloud backup: if you change phone or uninstall the app, your books do not follow.</li><li>No sending of books on our side: we have no server, no relay, and no copy of what you send.</li></ul>
 <h2>Permissions requested</h2>
-<ul>
-  <li><strong>Microphone</strong> — dictate the steps of a card. Offline by default;
-    online only if you enable it.</li>
-  <li><strong>Internet</strong> — download a translation model, only at your request.</li>
-  <li><strong>Camera and photos</strong> — choose the illustration for a card, through
-    Android's own pickers.</li>
-</ul>
-
+<table><thead><tr><th>Permission</th><th>Why</th></tr></thead><tbody><tr><td>Microphone (<code>RECORD_AUDIO</code>)</td><td>Dictate the steps of a card. Offline by default; online only if you enable it.</td></tr><tr><td>Internet (<code>INTERNET</code>)</td><td>Download a translation model, and the photos of a received book whose host put them online, at your request. Send crash reports and, if you accept them, usage statistics (Firebase).</td></tr><tr><td>Photo access</td><td>Pick a photo for a card, through Android's picker.</td></tr></tbody></table>
 <h2>Deleting your data</h2>
-<p>
-  Long-press a property card, then "Supprimer". To erase everything: uninstall the app,
-  or clear its data from Settings › Apps › Bon séjour › Storage. There is no request
-  to send us: we have access to nothing.
-</p>
-
+<ul><li>Delete a property: long-press its card, then "Supprimer".</li><li>Delete everything: uninstall the app, or clear its data from Settings › Apps › Bon séjour › Storage.</li><li>Usage statistics: turn them off in Settings. Uninstalling the app or clearing its data also erases the app-instance identifier.</li></ul>
+<p>Your books are never sent to us: there is nothing to ask us about them. Statistics and crash reports are linked to no name or account: we cannot find them for a given person. They are deleted automatically after 2 months (statistics) and 90 days (crashes).</p>
 <h2>Children</h2>
-<p>
-  The app is aimed at adults who rent out a home. It does not target children and does
-  not knowingly collect any data concerning them.
-</p>
-
-<h2>Changes to this policy</h2>
-<p>
-  This policy may be updated if the app changes significantly. The date of the last
-  update is shown at the top of this page.
-</p>
-
+<p>The app is not aimed at children and does not knowingly collect any data about them.</p>
+<h2>Changes</h2>
+<p>Any change to this policy will be published on this page, with a new update date.</p>
 <h2>Contact</h2>
-<p>
-  Publisher: Hugo Ferreira. App: Bon séjour (com.hfc.welcome_home). For any question
-  about this privacy policy: <a href="mailto:hugoferreirapro803@gmail.com">hugoferreirapro803@gmail.com</a>
-</p>
-
-<hr>
-
-<p class="footer">
-  Bon séjour — your rental’s welcome book, printed on paper. No cloud. No account. No advertising. No tracking.
-</p>
-
+<p>Publisher: HUGO FERREIRA CONSULTING (PIXELMORE). App: Bon séjour (<code>com.hfc.welcome_home</code>). For any question about this policy: bonsejour@pixelmore.app</p>
+</main>
 </body>
 </html>
