@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huis clos — Privacy Policy</title>
+<style>
+  :root { --ink: #14233A; --paper: #F4F6F8; --mute: #56677F; --faint: #D3DCE8; --accent: #17396B; }
+  * { box-sizing: border-box; }
+  body { background: var(--paper); color: var(--ink); font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 24px 80px; line-height: 1.6; }
+  h1 { font-weight: 600; letter-spacing: -0.5px; margin-bottom: 4px; font-size: 32px; color: var(--accent); }
+  .meta { color: var(--mute); font-size: 14px; margin-bottom: 40px; }
+  h2 { font-weight: 600; letter-spacing: -0.3px; margin: 36px 0 8px; font-size: 20px; }
+  p, li { color: var(--ink); font-size: 16px; }
+  a { color: var(--accent); }
+  hr { border: none; border-top: 1px solid var(--faint); margin: 48px 0; }
+  .footer { color: var(--mute); font-size: 13px; font-style: italic; }
+</style>
+</head>
+<body>
+
+<h1>Huis clos — Privacy Policy</h1>
+<p class="meta">Last updated: December 26, 2026 · Version 1.0</p>
+
+<p>
+  This privacy policy applies to the app <strong>“Huis clos”</strong>
+  (<code>com.hfc.huis_clos</code>), published on Google Play (Android) by
+  <strong>PIXELMORE</strong> (Hugo Ferreira).
+</p>
+<p>
+  <strong>App:</strong> Huis clos &nbsp;·&nbsp;
+  <strong>Publisher:</strong> PIXELMORE (Hugo Ferreira) &nbsp;·&nbsp;
+  <strong>Contact:</strong>
+  <a href="mailto:huisclos@pixelmore.app">huisclos@pixelmore.app</a>
+</p>
+
+<h2>Data collected</h2>
+<p>
+  <strong>Huis clos asks for no account and knows neither your name nor your email
+  address.</strong> Your progress and settings stay on your device. The app itself
+  collects no data. Only Google's advertising module (Google AdMob), described below,
+  receives data when an ad is shown.
+</p>
+
+<h2>No data sent to our servers</h2>
+<p>
+  We have no server: no account, no cloud, no sync. The game works <strong>offline</strong>;
+  the connection is only used by two Google services: Google Play, for the one-time
+  purchase and updates, and Google AdMob, to show ads.
+</p>
+
+<h2>No account required</h2>
+<p>
+  You do not need an account to play. We ask for no email, name, phone number or any
+  other identifying information.
+</p>
+
+<h2>Advertising (Google AdMob)</h2>
+<p>
+  The free version shows very few ads: <strong>one full-screen ad when leaving the
+  “Case closed” screen</strong>, never during a case. No ad during the <strong>first
+  3 days</strong> of use, then at most one ad every <strong>3 solved cases</strong> and
+  <strong>2 per day</strong>. The <strong>one-time purchase removes all ads</strong>:
+  once bought, the app loads none.
+</p>
+<p>
+  Ads are served by <strong>Google AdMob</strong> (Google Mobile Ads SDK). This SDK
+  collects and shares with Google, for <strong>advertising, analytics and fraud
+  prevention</strong>: the IP address (from which an approximate location can be
+  estimated), app interactions (launches, taps, ads viewed), diagnostics (launch time,
+  crashes, battery use) and device identifiers (<strong>Android advertising ID</strong>,
+  App Set ID). This data is encrypted in transit. We have no access to it.
+</p>
+<p>
+  Where the law requires it (European Economic Area, United Kingdom, Switzerland…), a
+  Google consent form is shown before any ad; you can reopen it at any time in
+  <strong>Settings → Privacy options</strong>. You can also reset or delete the
+  advertising ID in the Android settings. Details:
+  <a href="https://policies.google.com/technologies/ads">Google's advertising policies</a>.
+</p>
+
+<h2>One-time purchase through Google Play</h2>
+<p>
+  The app offers a <strong>one-time purchase</strong> (no subscription) that unlocks all
+  40 cases and removes ads. It is handled entirely by <strong>Google Play</strong>
+  (Google Play Billing): we never see, receive or store <strong>any payment data</strong>
+  — no card number, identity or billing address. The only effect in the app is a
+  “purchased” flag stored on your device; the purchase can be restored after a
+  reinstall. Payment by Google is governed by
+  <a href="https://policies.google.com/privacy">Google's privacy policy</a>.
+</p>
+
+<h2>Your ideas by email</h2>
+<p>
+  The “An idea, a problem? Write to us” button opens <strong>your own mail app</strong>
+  with an email already written (your text, the app version and the phone's language).
+  The app sends nothing itself: you read the email and decide whether to send it. We
+  only use your address to reply to you.
+</p>
+
+<h2>Permissions</h2>
+<p>
+  The app asks for no sensitive Android permission: no location, contacts, photos,
+  microphone, camera or shared storage. The declared permissions are added by Google's
+  modules: <code>com.android.vending.BILLING</code> (one-time purchase),
+  <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> (talking to Google Play and
+  AdMob), <code>com.google.android.gms.permission.AD_ID</code> and the
+  <code>ACCESS_ADSERVICES_*</code> permissions (Android advertising ID and ad services),
+  plus a few technical permissions of the ads SDK.
+</p>
+
+<h2>Local data storage</h2>
+<p>
+  Your settings and progress are stored locally by the app (built with Flutter) with
+  <strong>Hive</strong>, a local database kept in a private file that the system reserves
+  for the app and that no other app can read. It holds:
+</p>
+<ul>
+  <li><strong>Your settings</strong> — light/dark/system theme, sounds, tutorial seen.</li>
+  <li><strong>Your progress</strong> — solved cases, times, hints used, daily case streak.</li>
+  <li><strong>Cases in progress</strong> — people placed, crosses and struck clues, to resume after closing.</li>
+  <li><strong>Ad pacing</strong> — first launch date, cases solved since the last ad, ads shown today.</li>
+  <li><strong>The purchase flag</strong> — a simple “purchased” marker.</li>
+</ul>
+<p>This data stays on your device and is never transmitted.</p>
+
+<h2>Deleting your data</h2>
+<p>
+  Uninstalling the app permanently deletes all data it stored on your device. You can
+  also use <strong>Settings → Apps → Huis clos → Storage → Clear data</strong>. Your
+  one-time purchase stays tied to your Google Play account and can be restored after a
+  reinstall.
+</p>
+
+<h2>Children</h2>
+<p>
+  Huis clos is meant for adults (crime cases) and does not target children. The game has
+  no communication between players and asks for no personal data; ads are not directed
+  at children.
+</p>
+
+<h2>Your rights</h2>
+<p>
+  We hold no data that names you. For payment or advertising data, contact Google
+  (Google Play, Google AdMob): see <a href="https://policies.google.com/privacy">Google's
+  privacy policy</a>.
+</p>
+
+<h2>Changes to this policy</h2>
+<p>
+  This policy may be updated if the app changes significantly. If a future version added
+  anything that collects data, this page would be updated <strong>before</strong> that
+  version goes live.
+</p>
+
+<h2>Contact</h2>
+<p>
+  Publisher: PIXELMORE (Hugo Ferreira), for the app “Huis clos”. For any question about
+  this privacy policy: <a href="mailto:huisclos@pixelmore.app">huisclos@pixelmore.app</a>
+</p>
+
+<hr>
+
+<p class="footer">
+  Huis clos · com.hfc.huis_clos — deduction cases on the plan of a house, offline. No account. Very few ads, removed by the one-time purchase.
+</p>
+
+</body>
+</html>

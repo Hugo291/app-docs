@@ -29,6 +29,7 @@ Politiques de confidentialité et documents légaux pour mes applications Androi
 | Le Compte y est | [Confidentialité](https://hugo291.github.io/app-docs/compte-y-est/privacy.html) | [Privacy](https://hugo291.github.io/app-docs/compte-y-est/privacy.en.html) | |
 | Ponts | [Confidentialité](https://hugo291.github.io/app-docs/ponts/privacy.html) | [Privacy](https://hugo291.github.io/app-docs/ponts/privacy.en.html) | |
 | Yam's | [Confidentialité](https://hugo291.github.io/app-docs/yams/privacy.html) | [Privacy](https://hugo291.github.io/app-docs/yams/privacy.en.html) | |
+| Huis clos | [Confidentialité](https://hugo291.github.io/app-docs/huis-clos/privacy.html) | [Privacy](https://hugo291.github.io/app-docs/huis-clos/privacy.en.html) | |
 | Embouteillage | [Confidentialité](https://hugo291.github.io/app-docs/embouteillage/privacy.html) | [Privacy](https://hugo291.github.io/app-docs/embouteillage/privacy.en.html) | |
 | Le Détective Logique | [Confidentialité](https://hugo291.github.io/app-docs/detective-logique/privacy.html) | [Privacy](https://hugo291.github.io/app-docs/detective-logique/privacy.en.html) | |
 | Machine folle | [Confidentialité](https://hugo291.github.io/app-docs/machine-folle/privacy.html) | [Privacy](https://hugo291.github.io/app-docs/machine-folle/privacy.en.html) | |
