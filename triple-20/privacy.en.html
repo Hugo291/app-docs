@@ -21,7 +21,7 @@
 <body>
 
 <h1>Triple <span>20</span> — Privacy Policy</h1>
-<p class="meta">Last updated: December 25, 2026 · Version 1.3 (Android, iPhone and iPad) · <code>com.hfc.flechette</code></p>
+<p class="meta">Last updated: December 26, 2026 · Version 1.4 (Android, iPhone and iPad) · <code>com.hfc.flechette</code></p>
 
 <p>This policy applies to the Android app <strong>Triple 20</strong> ("Triple 20 – Darts
 Scoreboard" on Google Play, <code>com.hfc.flechette</code>), published on Google Play by
@@ -72,7 +72,11 @@ the same.</p>
  address, from which Google derives an <strong>approximate location</strong> (country, region)
  without storing the address, where the install came from (for example the Google Play listing)
  and, if you allow it, the advertising ID. <strong>No player name, score, game history or profile
- is sent</strong>: the app logs no event of its own.</p>
+ is sent.</strong></p>
+<p>Up to version 1.3.3, the app logs no event of its own. Later versions add two, to know how many people
+ play in a day: <strong>game started or resumed</strong> (game mode, number of players) and <strong>game
+ finished</strong> (game mode, number of players, played alone or with others, duration). They follow the
+ same consent as the rest of the measurement: without it, nothing is sent.</p>
 <p><strong>Purpose</strong>: knowing how many people use the app, on which devices and in which
  countries, and measuring ad revenue, in order to improve it. PIXELMORE only sees aggregated
  reports in Firebase. Google processes this data on our behalf and keeps it for at most 14
@@ -138,8 +142,8 @@ no storage, no notifications. The permissions it declares serve advertising and 
 one internal permission:</p>
 <ul>
   <li><strong>Internet</strong> (<code>INTERNET</code>) and <strong>network state</strong>
-  (<code>ACCESS_NETWORK_STATE</code>) — loading ads and sending permitted Analytics events. No game data goes through
-  this connection.</li>
+  (<code>ACCESS_NETWORK_STATE</code>) — loading ads and sending permitted Analytics events. No player name, score or
+  game history goes through this connection.</li>
   <li><strong>Advertising ID and Android advertising services</strong>
   (<code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>,
   <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>) — added by
@@ -194,7 +198,8 @@ to us at the address below.</p>
 
 <h2>Changes</h2>
 <p>Any change to this policy is published on this page, with a new update date. This version
-1.3 of December 25, 2026 adds the section “On iPhone and iPad”; nothing changes for Android. Version
+1.4 of December 26, 2026 describes the two game events of the Android versions after 1.3.3. Version 1.3 of
+December 25, 2026 added the section “On iPhone and iPad”. Version
 1.2 of December 18, 2026 replaced version 1.1 of September 23, 2026, which stated that no
 audience measurement tool was included: that has been inaccurate since version 1.1.2 of the app
 (October 2026), which contains Google Analytics for Firebase, described above. Version 1.1 itself
