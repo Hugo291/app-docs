@@ -21,7 +21,7 @@
 <body>
 
 <h1>Tour de <span>Garde</span> — Privacy Policy</h1>
-<p class="meta">Last updated: December 29, 2026 · Version 2.5 (count of openings, recommendation score) · <code>com.hfc.wave</code> · <a href="privacy.html">Français</a></p>
+<p class="meta">Last updated: December 29, 2026 · Version 2.5 (count of openings, recommendation score, levels lost or left) · <code>com.hfc.wave</code> · <a href="privacy.html">Français</a></p>
 
 <p>This policy applies to the app <strong>Tour de Garde</strong> (<code>com.hfc.wave</code>), published on Google
 Play (Android) and on the App Store (iPhone and iPad) by <strong>PIXELMORE</strong> (Hugo Ferreira). It describes exactly what the app does with your data.</p>
@@ -179,22 +179,24 @@ reward in return and does not send you to any rating page.</p>
 
 <h2>Anonymous count of the first levels</h2>
 <p>Since version 1.9, to learn where new players stop before the first boss, the game sends, once each, which of levels
-1-1 to 1-6 you try and which you win: twelve sends at most, for the whole life of your game. Only games started with
+1-1 to 1-6 you try and which you win; since version 1.11, also the first time you lose one of them or leave it during a
+battle: twenty-four sends at most, for the whole life of your game. Only games started with
 version 1.9 or later are counted. This count is on at first; you can turn it off at any time in Settings → “Help improve
 the game”. Once off, nothing more is sent.</p>
 <ul>
-  <li><strong>What is sent</strong>: the level (1-1 to 1-6), “tried” or “won”, the game's version number, the week your
+  <li><strong>What is sent</strong>: the level (1-1 to 1-6), “tried”, “won”, “lost” or “left”, for the last two the
+  number of waves launched, for a level won whether it had been lost before, the game's version number, the week your
   game started (for example 2027-W01) and the send time given by the server. Nothing else.</li>
   <li><strong>Anonymous</strong>: no account, name, device or advertising identifier is attached. Each send carries its
   own randomly drawn number: even two sends from the same phone cannot be linked to each other.</li>
   <li><strong>Where</strong>: in the same Google Firebase (Cloud Firestore) database as the surveys, hosted in Europe,
   under the same conditions (see above); sends can be written but not read back from the app.</li>
-  <li><strong>What for</strong>: PIXELMORE counts, week by week, how many new players try and win each of these levels,
+  <li><strong>What for</strong>: PIXELMORE counts, week by week, how many new players try, win, lose or leave each of these levels,
   to make the start of the game clearer. These figures are neither sold nor shared with other third parties.</li>
 </ul>
 
 <h2>Anonymous count of openings</h2>
-<p>Since version 1.10.3, to learn how many times the game is opened each day, the game adds 1 to the day's total the first
+<p>Since version 1.11, to learn how many times the game is opened each day, the game adds 1 to the day's total the first
 time you open it that day: only once per day and per phone. This count is on at first and is turned off in the same place as
 the count of the first levels: Settings → “Help improve the game”. Once off, nothing more is sent.</p>
 <ul>
