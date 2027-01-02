@@ -21,7 +21,7 @@
 <body>
 
 <h1>Tour de <span>Garde</span> — Privacy Policy</h1>
-<p class="meta">Last updated: December 29, 2026 · Version 2.5 (count of openings, recommendation score, levels lost or left) · <code>com.hfc.wave</code> · <a href="privacy.html">Français</a></p>
+<p class="meta">Last updated: January 2, 2027 · Version 2.6 (count of reminders, notifications, Guard Club) · <code>com.hfc.wave</code> · <a href="privacy.html">Français</a></p>
 
 <p>This policy applies to the app <strong>Tour de Garde</strong> (<code>com.hfc.wave</code>), published on Google
 Play (Android) and on the App Store (iPhone and iPad) by <strong>PIXELMORE</strong> (Hugo Ferreira). It describes exactly what the app does with your data.</p>
@@ -46,13 +46,13 @@ collected on iOS, never linked to your identity.</li>
 
 <h2>What the app does not do</h2>
 <p>No game account is required: no sign-up, no email address, no phone number. There is no game server: nothing you do
-in Tour de Garde is sent to PIXELMORE, with three optional and anonymous exceptions, described below: the surveys, the count of the first levels and the count of openings. The app does not access your contacts, location, photos, microphone or camera,
-and contains no audience-measurement tool (no Google Analytics) other than the anonymous count of openings described below, no crash reporting and no tracking
+in Tour de Garde is sent to PIXELMORE, with four optional and anonymous exceptions, described below: the surveys, the count of the first levels, the count of openings and the count of reminders. The app does not access your contacts, location, photos, microphone or camera,
+and contains no audience-measurement tool (no Google Analytics) other than the anonymous counts of openings and reminders described below, no crash reporting and no tracking
 library; Firebase is only used to receive the survey answers and these counts. No data is sold, rented or passed to data brokers.</p>
 <p>Five Google services are involved, though, each one only when you choose to use it, except the counts of the first
-levels and of openings, on at first and turned off together in Settings: <strong>purchases</strong>
+levels, of openings and of reminders, on at first and turned off together in Settings: <strong>purchases</strong>
 (Google Play), the <strong>rewarded video</strong> “Free Écus” (Google AdMob), <strong>Google Play Games</strong>, the
-<strong>surveys</strong> after a purchase or a pack and the <strong>counts of the first levels and of openings</strong> (Google Firebase) and, if you open it, the game's Google Play page
+<strong>surveys</strong> after a purchase or a pack and the <strong>counts of the first levels, of openings and of reminders</strong> (Google Firebase) and, if you open it, the game's Google Play page
 (sharing, rating). They are described below.</p>
 
 <h2>Your progress stays on your device</h2>
@@ -67,14 +67,17 @@ account backup, which we cannot access.</p>
 
 <h2>Offline</h2>
 <p>The game works fully offline: playing, progress and the local save need no Internet. Only purchases, the rewarded
-video, Google Play Games, the surveys, the counts of the first levels and of openings, sharing a victory and opening the Google Play page use the network.</p>
+video, Google Play Games, the surveys, the counts of the first levels, of openings and of reminders, sharing a victory and opening the Google Play page use the network.</p>
 
 <h2>Optional purchases, through Google Play</h2>
-<p>The whole campaign can be played without paying anything. The app offers, with no subscription:</p>
+<p>The whole campaign can be played without paying anything. The app offers:</p>
 <ul>
   <li><strong>Premium</strong>, a one-time purchase: unlocks ×5 speed during the assault and guarantees that no ad will
   ever be offered to you (“Free Écus” are then collected with one tap, without a video).</li>
   <li><strong>Purses of Écus</strong> (consumable purchases, in the Shop): add Écus to your balance.</li>
+  <li><strong>Packs and castles</strong>, one-time purchases.</li>
+  <li><strong>The “Guard Club”</strong>, an optional subscription, monthly or yearly: it renews by itself until you cancel it, at any
+  time, in your Google Play subscriptions.</li>
 </ul>
 <ul>
   <li><strong>Payment is handled entirely by Google Play</strong>, under the
@@ -209,12 +212,28 @@ the count of the first levels: Settings → “Help improve the game”. Once of
   one version to the next. These figures are neither sold nor shared with other third parties.</li>
 </ul>
 
+<h2>Anonymous count of reminders</h2>
+<p>The game can remind you to come back and play, only if you accept. These reminders are scheduled by your phone: no server sends
+them. Since version 1.12, to learn whether they are useful, the game adds 1 to the day's total when you are asked, when you accept
+and when you tap a reminder. This count is on at first and is turned off in the same place as the two others: Settings → “Help
+improve the game”. Once off, nothing more is sent.</p>
+<ul>
+  <li><strong>What is sent</strong>: today's date on your phone, “asked”, “accepted” or “reminder tapped”, and “plus one”. Nothing
+  else.</li>
+  <li><strong>Anonymous</strong>: only three totals per day are kept, shared by all players. No account, name, device or
+  advertising identifier.</li>
+  <li><strong>Where</strong>: in the same Google Firebase (Cloud Firestore) database, hosted in Europe, under the same
+  conditions; the totals cannot be read back from the app.</li>
+  <li><strong>What for</strong>: PIXELMORE sees whether reminders bring players back. These figures are neither sold nor shared with
+  other third parties.</li>
+</ul>
+
 <h2>Google Play statistics</h2>
 <p>For users who have turned on usage and diagnostics sharing on their phone, Google may provide PIXELMORE, in the Play
 Console, with aggregated statistics (installs, crashes). These statistics come from Google Play, not from the app.</p>
 
 <h2>Android permissions</h2>
-<p>The app uses no sensitive permission: no camera, microphone, location, contacts, storage or notifications. It
+<p>The app uses no sensitive permission: no camera, microphone, location, contacts or storage. It
 declares:</p>
 <ul>
   <li><strong>Google Play billing</strong> (<code>com.android.vending.BILLING</code>) — for the purchases described
@@ -229,6 +248,9 @@ declares:</p>
   <li><strong>Background tasks</strong> (<code>android.permission.WAKE_LOCK</code>,
   <code>android.permission.FOREGROUND_SERVICE</code>) — added by Google and AndroidX libraries to finish their network
   exchanges; the game does not use them.</li>
+  <li><strong>Notifications</strong> (<code>android.permission.POST_NOTIFICATIONS</code>,
+  <code>android.permission.RECEIVE_BOOT_COMPLETED</code>, <code>android.permission.VIBRATE</code>) — for game reminders and pack announcements, only if you accept them. Your
+  phone schedules them itself, and sets them again after a restart. They can be turned off in the game's or Android's settings.</li>
   <li><strong>Internal permission</strong> (<code>com.hfc.wave.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>) —
   added automatically by AndroidX; it keeps the app's internal messages private.</li>
 </ul>
@@ -245,7 +267,7 @@ delete them in the Google Play Games app (Settings → Delete Play Games account
 <a href="https://myaccount.google.com/">your Google account</a>. For data processed by Google AdMob, use the
 advertising ID settings described above and <a href="https://myaccount.google.com/">your Google account</a>.</p>
 
-<p>Survey answers and the sends of the counts of the first levels and of openings carry no identifier: PIXELMORE cannot tell which are
+<p>Survey answers and the sends of the counts of the first levels, of openings and of reminders carry no identifier: PIXELMORE cannot tell which are
 yours, and so cannot delete them individually.
 If you wrote a word by mistake, write to us at the address below quoting its text and we will delete it.</p>
 
@@ -253,7 +275,7 @@ If you wrote a word by mistake, write to us at the address below quoting its tex
 <p>Apart from the order information Google Play sends for a purchase, we hold no data that identifies you; Google Play
 Games and Google AdMob data are held by Google, which is responsible for it and with which you can exercise your rights
 (access, erasure, objection, withdrawal of consent). Under the GDPR you also have, towards us, the rights of access,
-rectification, erasure and objection; apart from the anonymous survey answers and the anonymous counts of the first levels and of openings (see above), there is nothing to rectify or erase on our side, but you can write to us at the
+rectification, erasure and objection; apart from the anonymous survey answers and the anonymous counts of the first levels, of openings and of reminders (see above), there is nothing to rectify or erase on our side, but you can write to us at the
 address below. You can lodge a complaint with the <a href="https://www.cnil.fr/fr/plaintes">CNIL</a> or the data
 protection authority of your country.</p>
 
