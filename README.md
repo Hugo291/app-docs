@@ -37,6 +37,7 @@ Politiques de confidentialité et documents légaux pour mes applications Androi
 | Machine folle | [Confidentialité](https://hugo291.github.io/app-docs/machine-folle/privacy.html) | [Privacy](https://hugo291.github.io/app-docs/machine-folle/privacy.en.html) | |
 | Tour de Garde | [Confidentialité](https://hugo291.github.io/app-docs/tour-de-garde/privacy.html) | [Privacy](https://hugo291.github.io/app-docs/tour-de-garde/privacy.en.html) | |
 | Wordspot | [Confidentialité](https://hugo291.github.io/app-docs/wordspot/privacy.html) | [Privacy](https://hugo291.github.io/app-docs/wordspot/privacy.en.html) | |
+| Cromelot | [Confidentialité](https://hugo291.github.io/app-docs/cromelot/privacy.html) | [Privacy](https://hugo291.github.io/app-docs/cromelot/privacy.en.html) | |
 
 L'index public (`index.html`) reste la source de vérité pour la liste affichée aux utilisateurs ; ce tableau la reflète pour la lecture sur GitHub.
 
